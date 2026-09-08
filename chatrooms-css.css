@@ -1,0 +1,234 @@
+#chatrooms {
+    background-color: #fff; 
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+}
+
+#chatrooms h2 {
+    color: #ff6699; 
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.chatroom-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); 
+    gap: 20px; 
+    max-width: 1200px; 
+}
+
+.chatroom {
+    background-color: #fff; 
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.chatroom h3 {
+    color: #ff6699; 
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.chatroom p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+
+main {
+    padding-top: 50px; 
+    margin-top: auto;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #ff6699; 
+    color: #fff; 
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #ff3366; 
+}
+
+
+.menu-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+/* hamburger icon */
+.line {
+    width: 30px;
+    height: 3px;
+    background-color: #ff6699;
+    margin: 5px;
+}
+
+.menu {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8); /* Semi-transparent black */
+    padding: 20px;
+    z-index: 1;
+    text-align: center; 
+}
+
+.menu.active {
+    display: block;
+}
+
+.menu ul {
+    padding: 0;
+    margin: 0;
+    list-style: none; 
+}
+
+.menu li {
+    margin-bottom: 20px; 
+}
+
+.menu li a {
+    color: #fff; 
+    text-decoration: none;
+    font-size: 18px;
+    display: block; 
+    width: 100%; 
+}
+
+.menu-toggle.active .line {
+    background-color: #fff; /* Change hamburger icon color when active */
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ensure body takes at least the full height of the viewport */
+}
+
+
+footer {
+    background-color: #ff6699;
+    padding: 20px;
+    text-align: center;
+    color: #fff;
+}
+
+footer nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+footer nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-column {
+    flex-basis: calc(25% - 20px);
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-column:last-child {
+    margin-right: 0;
+}
+
+.footer-column h3 {
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.footer-column ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 5px;
+}
+
+.footer-column ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-column form {
+    margin-top: 10px;
+}
+
+.footer-column input[type="email"],
+.footer-column button {
+    padding: 5px 10px;
+    margin-right: 5px;
+    border-radius: 3px;
+    border: 1px solid #fff;
+    background-color: transparent;
+    color: #fff;
+}
+
+.footer-column input[type="email"] {
+    width: 150px;
+}
+
+.footer-column button {
+    cursor: pointer;
+    background-color: #ff6699;
+}
+
+.footer-column button:hover {
+    background-color: #ff3366;
+}
+
+.social-icons {
+    display: flex;
+    flex-direction: column;
+}
+
+.social-icons li {
+    margin-bottom: 5px;
+}
+
+.social-icons li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.social-icons li a i {
+    margin-right: 5px;
+}
+.hidden{
+  display: none;
+}
+@media screen and (max-width: 768px) {
+    header nav ul li {
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    footer nav ul li {
+        display: block;
+        margin-bottom: 10px;
+    }
+}

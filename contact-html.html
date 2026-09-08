@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="contact-css.css">
+</head>
+
+<body>
+    <header>
+        <a href="sexally-html.html"><img src="sexally-logo-final.png" alt="Sexally Logo" id="logo"></a>
+        <div class="menu-toggle">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="articles-html.html">Articles</a></li>
+                <li><a href="chatrooms-html.html">ChatRooms</a></li>
+                <li><a href="quizzes-html.html">Quizzes</a></li>
+                <li><a href="sexally-html.html">Main</a></li>
+                <li><a href="contact-html.html">Contact us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form id="contact-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" required></textarea><br>
+            <button type="submit">Submit</button>
+        </form>
+        <div id="success-message" class="hidden">
+            Your message has been successfully submitted!
+        </div>
+    </section>
+
+    <script>
+        document.getElementById("contact-form").addEventListener("submit", function(event) {
+            event.preventDefault(); 
+
+            if (validateForm()) {
+                setTimeout(function() {
+                    document.getElementById("success-message").classList.remove("hidden");
+                }, 1000); // delay of 1 second
+            }
+        });
+
+        function validateForm() {
+            var name = document.getElementById("name").value;
+            var email = document.getElementById("email").value;
+            var message = document.getElementById("message").value;
+
+            if (name.trim() === "" || email.trim() === "" || message.trim() === "") {
+                alert("Please fill in all fields.");
+                return false;
+            }
+
+            return true;
+        }
+
+        
+    </script>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-column">
+            <h3>Subscribe to our newsletter</h3>
+            <p>Stay updated with our latest news and offers.</p>
+            <form id="newsletter-form">
+                <input type="email" id="newsletter-email" placeholder="Enter your email">
+                <button type="submit">Subscribe</button>
+            </form>
+          <div id="newsletter-success" class="hidden">Thank you! You will be informed about all the latest news!</div>
+        </div>
+        <div class="footer-column">
+            <h3>Sexally</h3>
+            <ul>
+                <li><a href="sexally-html.html">Main</a></li>
+                <li><a href="articles-html.html">Articles</a></li>
+                <li><a href="chatrooms-html.html">ChatRooms</a></li>
+                <li><a href="quizzes-html.html">Quizzes</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Support</h3>
+            <ul>
+                <li><a href="contact-html.html">Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Follow Us</h3>
+            <ul class="social-icons">
+                <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+                <li><a href="#"><i class="fab fa-facebook"></i> Facebook</a></li>
+                <li><a href="#"><i class="fab fa-tiktok"></i> TikTok</a></li>
+            </ul>
+        </div>
+    </div>
+    <p>&copy; 2024 Sexally. All rights reserved.</p>
+</footer>
+
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const menu = document.querySelector('.menu');
+
+            menuToggle.addEventListener('click', function() {
+                menu.classList.toggle('active');
+            });
+});
+    </script>
+<script src="chatrooms-js.js"> </script>
+</body>
+</html>

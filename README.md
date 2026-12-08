@@ -24,3 +24,5 @@ As a static front-end application, Sexally requires no heavy dependencies or loc
 
 1. Clone the repository to your local machine:
    git clone https://github.com/evapantazh/Sexally-Web-Platform.git
+
+Or you can access the webpage inside github's platform following this link:  https://evapantazh.github.io/Sexally-Web-Platform/
